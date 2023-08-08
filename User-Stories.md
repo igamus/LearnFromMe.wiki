@@ -94,12 +94,9 @@
   * At any time, from the nav bar
   * From a `/cart` page
 
-### Update
+### Update/Delete
 
 * As a logged-in or unregistered user, I would like to be able to update my cart
   * From a `/cart` page
   * Up until my cart is empty 
-
-### Delete
-
 * As a logged-in or unregistered user, I would like to be able to clear my cart with the push of a single button on the `/cart` page

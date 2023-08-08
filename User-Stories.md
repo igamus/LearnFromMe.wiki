@@ -49,6 +49,7 @@
     * So that I can easily fix up my inputs
   * I would like to be able to navigate back-and-forth in the form series and see my input data
     * So that I can update data if I realize I've forgotten something
+  * Courses should be video uploads
   * If I submit valid data, I would like the course to be created and to be navigated to its `/class/:classId` page
     * So I can see what I created
     * So that I can share knowledge!

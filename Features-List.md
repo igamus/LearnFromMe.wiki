@@ -30,8 +30,7 @@ Users can
 * View their cart
   * From the navigation bar
   * From a Cart page
-* Remove courses from their cart
-* Clear their cart
+* Remove courses from their cart/clear their cart
 
 ## Additional potential MVP features
 

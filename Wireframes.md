@@ -1,6 +1,35 @@
 Extremely rough wireframes as screenshots of Udemy for the User, Courses, and Carts features.
 
 # Some fonts & colors
+## Fonts
+
+### Logo
+Custom
+* Classic sans serif
+* 
+
+### Serif one
+* Bold 700 Noto Serif Vithkuqi
+
+### Sans-serif one
+* Roboto
+* Libre Franklin
+* Archivo
+
+## Colors
+
+### Purples
+* Icon/notifications purple: #a435f0
+* Text/loading bar purple: #5624d0
+* Udemy business purple: #c2baf9
+
+### Other colors
+* "Black": #2d2f31
+* White: #ffffff
+* Search bar background: #f7f9fa
+* Ugly yellow: #eceb98
+* Star brown: #b4690e
+* Icon filler: #d1d7dc
 
 # Splash page
 

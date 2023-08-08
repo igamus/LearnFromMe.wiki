@@ -56,7 +56,7 @@
 
 ### Read
 
-* As an unregistered or logged-in user, I would like to be able to peruse courses on a general `/browse` page
+* As an unregistered or logged-in user, I would like to be able to peruse courses by departments in respective `/:department` pages
 * As an unregistered or logged-in user, I would like to see details about a specific course on a `/course/:courseId` page
   * As a logged-in user who owns the course, I would like to see videos from the course on the `/course/:courseId` page
     * To learn and grow as a human being or pass pre-calc, for whichever reason I want to use the app :)
@@ -97,10 +97,9 @@
 ### Update
 
 * As a logged-in or unregistered user, I would like to be able to update my cart
-  * At any time, from the nav bar
   * From a `/cart` page
   * Up until my cart is empty 
 
 ### Delete
 
-* As a logged-in or unregistered user, I would like to be able to clear my cart with the push of a single button
+* As a logged-in or unregistered user, I would like to be able to clear my cart with the push of a single button on the `/cart` page

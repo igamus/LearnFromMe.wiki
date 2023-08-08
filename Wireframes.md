@@ -6,7 +6,10 @@ Extremely rough wireframes as screenshots of Udemy for the User, Courses, and Ca
 ### Logo
 Custom
 * Classic sans serif
-* 
+* Almarai
+* Russo One
+* Dongle
+* Oxygen - 700 bold
 
 ### Serif one
 * Bold 700 Noto Serif Vithkuqi

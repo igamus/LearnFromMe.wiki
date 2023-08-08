@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Classes
+## Courses
 
 ### Create
 
@@ -56,9 +56,10 @@
 ### Read
 
 * As an unregistered or logged-in user, I would like to be able to peruse courses on a general `/browse` page
-* As an unregistered or logged-in user, I would like to see details about a specific class on a `/class/:classId` page
-  * As a logged-in user who owns the class, I would like to see videos from the class
+* As an unregistered or logged-in user, I would like to see details about a specific course on a `/course/:courseId` page
+  * As a logged-in user who owns the course, I would like to see videos from the course on the `/course/:courseId` page
     * To learn and grow as a human being or pass pre-calc, for whichever reason I want to use the app :)
+* As a logged-in user, I would like to view all of the courses I own on a centralized `/courses/current` page from where I can navigate to their respective `/course/:courseId` pages
 
 ### Update
 
@@ -92,9 +93,13 @@
   * At any time, from the nav bar
   * From a `/cart` page
 
-### Update/Delete
+### Update
 
 * As a logged-in or unregistered user, I would like to be able to update my cart
   * At any time, from the nav bar
   * From a `/cart` page
   * Up until my cart is empty 
+
+### Delete
+
+* As a logged-in or unregistered user, I would like to be able to clear my cart with the push of a single button

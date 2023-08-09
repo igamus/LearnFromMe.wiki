@@ -1,6 +1,6 @@
 Diagram that handles the Users, Courses, and Shopping Cart features.
 
-![learningspree (3)](https://github.com/igamus/LearnFromMe/assets/80405823/bb6cdc2f-1b49-4ccf-8ced-7d0e3e303047)
+![learningspree (5)](https://github.com/igamus/LearnFromMe/assets/80405823/83148bd6-5431-4902-ad35-425650bfc1f8)
 
 ***
 

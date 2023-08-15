@@ -8,7 +8,7 @@
   * If I attempt to send bad data, I would like to be prevented from doing so and be shown validation errors without losing my current input
     * So that I can easily fix up my inputs
   * Courses should be video uploads
-  * If I submit valid data, I would like the course to be created and to be navigated to its `/course/:courseId` page
+  * If I submit valid data, I would like the course to be created and to be navigated to its `/learn/:courseId` page
     * So I can see what I created
     * So that I can share knowledge!
 

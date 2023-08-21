@@ -1,4 +1,4 @@
-Welcome to the learningspree wiki!
+Welcome to the LearnFromMe wiki!
 
 * [MVP Docs](https://github.com/igamus/LearnFromMe/wiki/MVP-Docs)
 
